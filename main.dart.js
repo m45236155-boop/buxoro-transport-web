@@ -57254,9 +57254,9 @@ A.aNW.prototype={
 $1(a){var s,r,q,p,o,n,m,l,k,j=null,i=A.jH(a,B.d3)
 i=i==null?j:i.a
 s=(i==null?A.a_(A.av(u.b)):i).e
-if(s<13.5)return B.aN
+if(s<11.5)return B.aN
 r=s>=15.5
-q=B.e.dR(6+(s-13.5)*4,6,14)
+q=B.e.dR(4+(s-11.5)*2.5,4,14)
 i=A.c([],t._I)
 for(p=this.a.a,p=new A.bY(p,p.r,p.e),o=this.b;p.A();){n=p.d
 m=n.c
