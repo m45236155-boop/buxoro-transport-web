@@ -1,0 +1,2700 @@
+{
+ "version": 4,
+ "updatedAt": "2026-12-01T00:00",
+ "stops": [
+  {
+   "id": "s_buxoro_ashb",
+   "name": "Buxoro AShB",
+   "lat": 39.808041,
+   "lng": 64.429921
+  },
+  {
+   "id": "s_oxu",
+   "name": "OXU",
+   "lat": 39.80128,
+   "lng": 64.426544
+  },
+  {
+   "id": "s_kohna_va_boqiy_buxoro",
+   "name": "Ko‘hna va boqiy Buxoro",
+   "lat": 39.79761,
+   "lng": 64.423832
+  },
+  {
+   "id": "s_afrosiyob",
+   "name": "Afrosiyob"
+  },
+  {
+   "id": "s_8_sonli_poliklinika",
+   "name": "8-sonli poliklinika",
+   "lat": 39.793592,
+   "lng": 64.420645
+  },
+  {
+   "id": "s_11_maktab",
+   "name": "11-maktab",
+   "lat": 39.790418,
+   "lng": 64.420893
+  },
+  {
+   "id": "s_abu_bakr_siddiq",
+   "name": "Abu Bakr Siddiq",
+   "lat": 39.78666,
+   "lng": 64.419764
+  },
+  {
+   "id": "s_xoja_orif_mohitobon",
+   "name": "Xo‘ja Orif Mohitobon",
+   "lat": 39.788511,
+   "lng": 64.419759
+  },
+  {
+   "id": "s_1_sonli_notarius",
+   "name": "1-sonli notarius",
+   "lat": 39.783761,
+   "lng": 64.424034
+  },
+  {
+   "id": "s_samarqand_darvoza",
+   "name": "Samarqand darvoza",
+   "lat": 39.784463,
+   "lng": 64.420533
+  },
+  {
+   "id": "s_sitora_bolalar_bogi",
+   "name": "Sitora bolalar bog‘i",
+   "lat": 39.781647,
+   "lng": 64.428436
+  },
+  {
+   "id": "s_bolalar_shifoxonasi",
+   "name": "Bolalar shifoxonasi",
+   "lat": 39.779126,
+   "lng": 64.430563
+  },
+  {
+   "id": "s_yuridik_texnikum",
+   "name": "Yuridik texnikum",
+   "lat": 39.774362,
+   "lng": 64.431639
+  },
+  {
+   "id": "s_media_park",
+   "name": "Media park",
+   "lat": 39.770753,
+   "lng": 64.430494
+  },
+  {
+   "id": "s_buxoro_savdo_majmuasi",
+   "name": "Buxoro savdo majmuasi",
+   "lat": 39.76729,
+   "lng": 64.430446
+  },
+  {
+   "id": "s_mehnat_va_bandlik",
+   "name": "Mehnat va bandlik"
+  },
+  {
+   "id": "s_shahar_gaz",
+   "name": "Shahar gaz",
+   "lat": 39.763759,
+   "lng": 64.430354
+  },
+  {
+   "id": "s_xalqbank",
+   "name": "Xalqbank",
+   "lat": 39.762714,
+   "lng": 64.426769
+  },
+  {
+   "id": "s_sahid_zarafshon",
+   "name": "Sahid Zarafshon",
+   "lat": 39.76241,
+   "lng": 64.425234
+  },
+  {
+   "id": "s_buxdu",
+   "name": "BuxDU",
+   "lat": 39.762854,
+   "lng": 64.422514
+  },
+  {
+   "id": "s_paskual",
+   "name": "Paskual",
+   "lat": 39.757315,
+   "lng": 64.4237
+  },
+  {
+   "id": "s_buxmti",
+   "name": "BuxMTI",
+   "lat": 39.754468,
+   "lng": 64.423633
+  },
+  {
+   "id": "s_buxmti_yotoqxonasi",
+   "name": "BuxMTI yotoqxonasi",
+   "lat": 39.751378,
+   "lng": 64.424037
+  },
+  {
+   "id": "s_bek",
+   "name": "Bek",
+   "lat": 39.749015,
+   "lng": 64.422433
+  },
+  {
+   "id": "s_sadaf",
+   "name": "Sadaf",
+   "lat": 39.748677,
+   "lng": 64.422404
+  },
+  {
+   "id": "s_eyfel",
+   "name": "Eyfel",
+   "lat": 39.749112,
+   "lng": 64.418563
+  },
+  {
+   "id": "s_korzinka",
+   "name": "Korzinka",
+   "lat": 39.748781,
+   "lng": 64.417191
+  },
+  {
+   "id": "s_malaka_oshirish",
+   "name": "Malaka oshirish"
+  },
+  {
+   "id": "s_sogdiana",
+   "name": "Sogdiana",
+   "lat": 39.748857,
+   "lng": 64.411676
+  },
+  {
+   "id": "s_a_somiy",
+   "name": "A.Somiy",
+   "lat": 39.745904,
+   "lng": 64.410892
+  },
+  {
+   "id": "s_a_somiy_2",
+   "name": "A.Somiy-2",
+   "lat": 39.744764,
+   "lng": 64.410592
+  },
+  {
+   "id": "s_gulbiyon",
+   "name": "Gulbiyon",
+   "lat": 39.742254,
+   "lng": 64.406489
+  },
+  {
+   "id": "s_7_nohiya",
+   "name": "7-nohiya",
+   "lat": 39.743203,
+   "lng": 64.402654
+  },
+  {
+   "id": "s_ftiziatriya_va_pulmonologiya_markazi",
+   "name": "Ftiziatriya va pulmonologiya markazi",
+   "lat": 39.742451,
+   "lng": 64.400968
+  },
+  {
+   "id": "s_dtm",
+   "name": "DTM",
+   "lat": 39.739568,
+   "lng": 64.399433
+  },
+  {
+   "id": "s_ozbekon",
+   "name": "O‘zbekon",
+   "lat": 39.729486,
+   "lng": 64.395784
+  },
+  {
+   "id": "s_zarmanoq_2",
+   "name": "Zarmanoq-2",
+   "lat": 39.717356,
+   "lng": 64.391098
+  },
+  {
+   "id": "s_zarmanoq",
+   "name": "Zarmanoq",
+   "lat": 39.717356,
+   "lng": 64.391098
+  },
+  {
+   "id": "s_34_maktab",
+   "name": "34-maktab",
+   "lat": 39.717429,
+   "lng": 64.390962
+  },
+  {
+   "id": "s_harbiy_qism",
+   "name": "Harbiy qism",
+   "lat": 39.713346,
+   "lng": 64.388653
+  },
+  {
+   "id": "s_oba",
+   "name": "O‘ba",
+   "lat": 39.706079,
+   "lng": 64.3845
+  },
+  {
+   "id": "s_kunji_qala",
+   "name": "Kunji-Qal’a",
+   "lat": 39.683207,
+   "lng": 64.376746
+  },
+  {
+   "id": "s_omad_kafe",
+   "name": "Omad kafe"
+  },
+  {
+   "id": "s_novmetan",
+   "name": "Novmetan",
+   "lat": 39.680414,
+   "lng": 64.376815
+  },
+  {
+   "id": "s_22_maktab",
+   "name": "22-maktab",
+   "lat": 39.786981,
+   "lng": 64.430899
+  },
+  {
+   "id": "s_dilkusho_machit",
+   "name": "Dilkusho machit",
+   "lat": 39.784934,
+   "lng": 64.437584
+  },
+  {
+   "id": "s_dilkusho_2",
+   "name": "Dilkusho-2",
+   "lat": 39.781833,
+   "lng": 64.435696
+  },
+  {
+   "id": "s_sport_majmuasi",
+   "name": "Sport majmuasi",
+   "lat": 39.780575,
+   "lng": 64.432795
+  },
+  {
+   "id": "s_buxoro_savdo_majmuasi_2",
+   "name": "Buxoro savdo majmuasi-2",
+   "lat": 39.769629,
+   "lng": 64.430945
+  },
+  {
+   "id": "s_markaziy_bank",
+   "name": "Markaziy bank",
+   "lat": 39.759066,
+   "lng": 64.432064
+  },
+  {
+   "id": "s_nihol",
+   "name": "Nihol",
+   "lat": 39.757729,
+   "lng": 64.433203
+  },
+  {
+   "id": "s_3_sektor",
+   "name": "3-sektor",
+   "lat": 39.754299,
+   "lng": 64.434525
+  },
+  {
+   "id": "s_soliq_texnikumi",
+   "name": "Soliq texnikumi",
+   "lat": 39.749305,
+   "lng": 64.436464
+  },
+  {
+   "id": "s_pasportniy_stol",
+   "name": "Pasportniy stol",
+   "lat": 39.748623,
+   "lng": 64.437606
+  },
+  {
+   "id": "s_melodiya",
+   "name": "Melodiya",
+   "lat": 39.745691,
+   "lng": 64.439094
+  },
+  {
+   "id": "s_toqimachi_bozori",
+   "name": "To‘qimachi bozori",
+   "lat": 39.739592,
+   "lng": 64.442301
+  },
+  {
+   "id": "s_toqimachi_bosh_bekati",
+   "name": "To‘qimachi bosh bekati",
+   "lat": 39.739732,
+   "lng": 64.442747
+  },
+  {
+   "id": "s_sitora_bozori",
+   "name": "Sitora bozori",
+   "lat": 39.733989,
+   "lng": 64.450825
+  },
+  {
+   "id": "s_urganjiyon",
+   "name": "Urganjiyon",
+   "lat": 39.734823,
+   "lng": 64.456807
+  },
+  {
+   "id": "s_yuqori_razoni",
+   "name": "Yuqori Razoni",
+   "lat": 39.73633,
+   "lng": 64.470675
+  },
+  {
+   "id": "s_quyi_razoni",
+   "name": "Quyi Razoni",
+   "lat": 39.73307,
+   "lng": 64.470051
+  },
+  {
+   "id": "s_chorvachilik",
+   "name": "Chorvachilik",
+   "lat": 39.727413,
+   "lng": 64.466632
+  },
+  {
+   "id": "s_shayx_hovuz",
+   "name": "Shayx Hovuz",
+   "lat": 39.718543,
+   "lng": 64.463034
+  },
+  {
+   "id": "s_tutikunda",
+   "name": "Tutikunda",
+   "lat": 39.716339,
+   "lng": 64.482256
+  },
+  {
+   "id": "s_chorbakr_bosh_bekati",
+   "name": "Chorbakr bosh bekati",
+   "lat": 39.772581,
+   "lng": 64.381573
+  },
+  {
+   "id": "s_daryo",
+   "name": "Daryo",
+   "lat": 39.772604,
+   "lng": 64.382824
+  },
+  {
+   "id": "s_buxoro_suv_taminot",
+   "name": "Buxoro suv ta’minot",
+   "lat": 39.775219,
+   "lng": 64.389916
+  },
+  {
+   "id": "s_s_murodov",
+   "name": "S.Murodov",
+   "lat": 39.777372,
+   "lng": 64.393054
+  },
+  {
+   "id": "s_markaziy_bozor",
+   "name": "Markaziy bozor",
+   "lat": 39.780505,
+   "lng": 64.401504
+  },
+  {
+   "id": "s_markaziy_bozor_2",
+   "name": "Markaziy bozor-2",
+   "lat": 39.780878,
+   "lng": 64.401589
+  },
+  {
+   "id": "s_bolo_hovuz",
+   "name": "Bolo hovuz",
+   "lat": 39.778397,
+   "lng": 64.40787
+  },
+  {
+   "id": "s_ark_majmuasi",
+   "name": "Ark majmuasi",
+   "lat": 39.776678,
+   "lng": 64.408944
+  },
+  {
+   "id": "s_iib",
+   "name": "IIB",
+   "lat": 39.774088,
+   "lng": 64.406784
+  },
+  {
+   "id": "s_somoniylar_bogi",
+   "name": "Somoniylar bog‘i",
+   "lat": 39.775218,
+   "lng": 64.406724
+  },
+  {
+   "id": "s_baby_lux",
+   "name": "Baby lux",
+   "lat": 39.773766,
+   "lng": 64.40224
+  },
+  {
+   "id": "s_mirdostim",
+   "name": "Mirdo‘stim",
+   "lat": 39.773077,
+   "lng": 64.39539
+  },
+  {
+   "id": "s_81_mtm",
+   "name": "81-MTM",
+   "lat": 39.771031,
+   "lng": 64.39847
+  },
+  {
+   "id": "s_shaftolizor",
+   "name": "Shaftolizor",
+   "lat": 39.768314,
+   "lng": 64.398864
+  },
+  {
+   "id": "s_trikotaj_dorixona",
+   "name": "Trikotaj dorixona",
+   "lat": 39.764982,
+   "lng": 64.399805
+  },
+  {
+   "id": "s_volidai_abdulazizxon",
+   "name": "Volidai Abdulazizxon",
+   "lat": 39.765851,
+   "lng": 64.404745
+  },
+  {
+   "id": "s_tibbiyot_texnikumi",
+   "name": "Tibbiyot texnikumi",
+   "lat": 39.763641,
+   "lng": 64.412231
+  },
+  {
+   "id": "s_perinatal_markazi",
+   "name": "Perinatal markazi",
+   "lat": 39.760642,
+   "lng": 64.410382
+  },
+  {
+   "id": "s_ashor_mahalla",
+   "name": "Ashor mahalla",
+   "lat": 39.756828,
+   "lng": 64.408494
+  },
+  {
+   "id": "s_biti",
+   "name": "BITI",
+   "lat": 39.751472,
+   "lng": 64.404785
+  },
+  {
+   "id": "s_carmen",
+   "name": "Carmen",
+   "lat": 39.752954,
+   "lng": 64.406059
+  },
+  {
+   "id": "s_5_kichik_nohiya",
+   "name": "5-kichik nohiya",
+   "lat": 39.742949,
+   "lng": 64.404734
+  },
+  {
+   "id": "s_mirxan",
+   "name": "Mirxan",
+   "lat": 39.747553,
+   "lng": 64.402562
+  },
+  {
+   "id": "s_7_kichik_nohiya",
+   "name": "7-kichik nohiya",
+   "lat": 39.736115,
+   "lng": 64.401
+  },
+  {
+   "id": "s_orbita",
+   "name": "Orbita"
+  },
+  {
+   "id": "s_zebo",
+   "name": "Zebo"
+  },
+  {
+   "id": "s_yangi_ozbekiston",
+   "name": "Yangi O‘zbekiston",
+   "lat": 39.731724,
+   "lng": 64.417898
+  },
+  {
+   "id": "s_shifo_nur",
+   "name": "Shifo nur",
+   "lat": 39.741343,
+   "lng": 64.425684
+  },
+  {
+   "id": "s_salom_hayot",
+   "name": "Salom hayot",
+   "lat": 39.73577,
+   "lng": 64.426993
+  },
+  {
+   "id": "s_t_farogiy",
+   "name": "T.Farog‘iy"
+  },
+  {
+   "id": "s_omad",
+   "name": "Omad",
+   "lat": 39.733071,
+   "lng": 64.431063
+  },
+  {
+   "id": "s_foshun",
+   "name": "Foshun",
+   "lat": 39.719068,
+   "lng": 64.430949
+  },
+  {
+   "id": "s_foshun_2",
+   "name": "Foshun-2",
+   "lat": 39.721345,
+   "lng": 64.43043
+  },
+  {
+   "id": "s_losha",
+   "name": "Losha",
+   "lat": 39.710383,
+   "lng": 64.433025
+  },
+  {
+   "id": "s_laylak",
+   "name": "Laylak",
+   "lat": 39.704307,
+   "lng": 64.430681
+  },
+  {
+   "id": "s_chorrabot",
+   "name": "Chorrabot"
+  },
+  {
+   "id": "s_chaydaron",
+   "name": "Chaydaron",
+   "lat": 39.695802,
+   "lng": 64.428023
+  },
+  {
+   "id": "s_toytepa",
+   "name": "To‘ytepa",
+   "lat": 39.683885,
+   "lng": 64.423867
+  },
+  {
+   "id": "s_diyosiyo",
+   "name": "Diyosiyo",
+   "lat": 39.687111,
+   "lng": 64.425563
+  },
+  {
+   "id": "s_pataput",
+   "name": "Pataput",
+   "lat": 39.676337,
+   "lng": 64.423358
+  },
+  {
+   "id": "s_moxi_xossa",
+   "name": "Moxi Xossa",
+   "lat": 39.809666,
+   "lng": 64.437747
+  },
+  {
+   "id": "s_yuqumli_kasalliklar_shifoxonasi",
+   "name": "Yuqumli kasalliklar shifoxonasi",
+   "lat": 39.809505,
+   "lng": 64.429931
+  },
+  {
+   "id": "s_karvon_buyum_bozori",
+   "name": "Karvon buyum bozori",
+   "lat": 39.807226,
+   "lng": 64.428776
+  },
+  {
+   "id": "s_afsona_toyxonasi",
+   "name": "Afsona to‘yxonasi",
+   "lat": 39.795725,
+   "lng": 64.42192
+  },
+  {
+   "id": "s_pochta",
+   "name": "Pochta",
+   "lat": 39.766635,
+   "lng": 64.425538
+  },
+  {
+   "id": "s_uztelecom",
+   "name": "Uztelecom",
+   "lat": 39.766558,
+   "lng": 64.419417
+  },
+  {
+   "id": "s_sport_kompleks",
+   "name": "Sport kompleks"
+  },
+  {
+   "id": "s_afshon_mahalla",
+   "name": "Afshon mahalla",
+   "lat": 39.757292,
+   "lng": 64.408367
+  },
+  {
+   "id": "s_gufik_avitsenna",
+   "name": "Gufik Avitsenna",
+   "lat": 39.754041,
+   "lng": 64.40632
+  },
+  {
+   "id": "s_qamishbar",
+   "name": "Qamishbar",
+   "lat": 39.749048,
+   "lng": 64.403622
+  },
+  {
+   "id": "s_chashma",
+   "name": "Chashma"
+  },
+  {
+   "id": "s_f_xojayev_mfy",
+   "name": "F.Xo‘jayev MFY",
+   "lat": 39.795081,
+   "lng": 64.407024
+  },
+  {
+   "id": "s_abu_xavs_maqbarasi",
+   "name": "Abu-Xavs maqbarasi"
+  },
+  {
+   "id": "s_mirdostim_2",
+   "name": "Mirdo‘stim-2",
+   "lat": 39.77382,
+   "lng": 64.403945
+  },
+  {
+   "id": "s_viloyat_bolalar_kutubxonasi",
+   "name": "Viloyat bolalar kutubxonasi",
+   "lat": 39.770675,
+   "lng": 64.403689
+  },
+  {
+   "id": "s_m_iqbol",
+   "name": "M.Iqbol"
+  },
+  {
+   "id": "s_40_maktab",
+   "name": "40-maktab",
+   "lat": 39.771698,
+   "lng": 64.382619
+  },
+  {
+   "id": "s_quttisoz",
+   "name": "Quttisoz"
+  },
+  {
+   "id": "s_baxt",
+   "name": "Baxt",
+   "lat": 39.75574,
+   "lng": 64.428939
+  },
+  {
+   "id": "s_ishonch",
+   "name": "Ishonch",
+   "lat": 39.768299,
+   "lng": 64.403578
+  },
+  {
+   "id": "s_viloyat_kasalxonasi",
+   "name": "Viloyat kasalxonasi",
+   "lat": 39.76803,
+   "lng": 64.408313
+  },
+  {
+   "id": "s_avtomobil_va_yollar_kolleji",
+   "name": "Avtomobil va yo‘llar kolleji",
+   "lat": 39.749268,
+   "lng": 64.406317
+  },
+  {
+   "id": "s_sugdiyona",
+   "name": "Sug‘diyona",
+   "lat": 39.749198,
+   "lng": 64.41127
+  },
+  {
+   "id": "s_bank_kolleji",
+   "name": "Bank kolleji",
+   "lat": 39.749249,
+   "lng": 64.409263
+  },
+  {
+   "id": "s_elit_max",
+   "name": "Elit Max",
+   "lat": 39.749159,
+   "lng": 64.414669
+  },
+  {
+   "id": "s_sardoba",
+   "name": "Sardoba",
+   "lat": 39.74898,
+   "lng": 64.42252
+  },
+  {
+   "id": "s_dilkor",
+   "name": "Dilkor",
+   "lat": 39.746736,
+   "lng": 64.42396
+  },
+  {
+   "id": "s_dinamo",
+   "name": "Dinamo",
+   "lat": 39.744129,
+   "lng": 64.423914
+  },
+  {
+   "id": "s_6_kichik_nohiya",
+   "name": "6-kichik nohiya",
+   "lat": 39.735898,
+   "lng": 64.427168
+  },
+  {
+   "id": "s_32_maktab",
+   "name": "32-maktab",
+   "lat": 39.738594,
+   "lng": 64.429775
+  },
+  {
+   "id": "s_olimpia_zahiralar_sport_kolleji",
+   "name": "Olimpia zahiralar sport kolleji"
+  },
+  {
+   "id": "s_aholi_shaharchasi_2",
+   "name": "Aholi shaharchasi-2",
+   "lat": 39.741909,
+   "lng": 64.441109
+  },
+  {
+   "id": "s_aholi_shaharchasi",
+   "name": "Aholi shaharchasi",
+   "lat": 39.742547,
+   "lng": 64.440302
+  },
+  {
+   "id": "s_dehoji_kochkisafed",
+   "name": "Dehoji (Ko‘chkisafed)",
+   "lat": 39.797069,
+   "lng": 64.321614
+  },
+  {
+   "id": "s_kochkisafed",
+   "name": "Ko‘chkisafed",
+   "lat": 39.800439,
+   "lng": 64.321215
+  },
+  {
+   "id": "s_sarhang",
+   "name": "Sarhang",
+   "lat": 39.805531,
+   "lng": 64.365209
+  },
+  {
+   "id": "s_dehcha",
+   "name": "Dehcha",
+   "lat": 39.800122,
+   "lng": 64.373304
+  },
+  {
+   "id": "s_tor_tor_mahalla",
+   "name": "Tor-tor mahalla",
+   "lat": 39.789666,
+   "lng": 64.390894
+  },
+  {
+   "id": "s_yuqori_yangiobod",
+   "name": "Yuqori Yangiobod"
+  },
+  {
+   "id": "s_madaniyat_bosh_bekati",
+   "name": "Madaniyat bosh bekati",
+   "lat": 39.788211,
+   "lng": 64.394381
+  },
+  {
+   "id": "s_madaniyat_chorraha",
+   "name": "Madaniyat chorraha",
+   "lat": 39.786972,
+   "lng": 64.394159
+  },
+  {
+   "id": "s_dorixona",
+   "name": "Dorixona",
+   "lat": 39.783758,
+   "lng": 64.398774
+  },
+  {
+   "id": "s_prestij_savdo_majmuasi",
+   "name": "Prestij savdo majmuasi",
+   "lat": 39.784338,
+   "lng": 64.39873
+  },
+  {
+   "id": "s_imzo",
+   "name": "Imzo",
+   "lat": 39.772641,
+   "lng": 64.403093
+  },
+  {
+   "id": "s_buxdu_fakulteti",
+   "name": "BuxDU fakulteti",
+   "lat": 39.76243,
+   "lng": 64.420927
+  },
+  {
+   "id": "s_ovir",
+   "name": "OVIR",
+   "lat": 39.756048,
+   "lng": 64.425817
+  },
+  {
+   "id": "s_markaziy_dorixona",
+   "name": "Markaziy dorixona",
+   "lat": 39.756053,
+   "lng": 64.430767
+  },
+  {
+   "id": "s_tezkor",
+   "name": "Tezkor"
+  },
+  {
+   "id": "s_tabassum_market",
+   "name": "Tabassum market",
+   "lat": 39.74325,
+   "lng": 64.440822
+  },
+  {
+   "id": "s_narshaxiy_bogi",
+   "name": "Narshaxiy bog‘i"
+  },
+  {
+   "id": "s_fvb",
+   "name": "FVB",
+   "lat": 39.776718,
+   "lng": 64.391587
+  },
+  {
+   "id": "s_aloqa_bank",
+   "name": "Aloqa bank",
+   "lat": 39.766128,
+   "lng": 64.44291
+  },
+  {
+   "id": "s_turon",
+   "name": "Turon",
+   "lat": 39.760136,
+   "lng": 64.447559
+  },
+  {
+   "id": "s_sharq",
+   "name": "Sharq",
+   "lat": 39.761928,
+   "lng": 64.452304
+  },
+  {
+   "id": "s_istiqlol",
+   "name": "Istiqlol"
+  },
+  {
+   "id": "s_qumgaran",
+   "name": "Qumgaran",
+   "lat": 39.754574,
+   "lng": 64.490582
+  },
+  {
+   "id": "s_ekspeditsiya",
+   "name": "Ekspeditsiya"
+  },
+  {
+   "id": "s_geofizika",
+   "name": "Geofizika",
+   "lat": 39.742765,
+   "lng": 64.486808
+  },
+  {
+   "id": "s_dehmirzayon",
+   "name": "Dehmirzayon",
+   "lat": 39.73822,
+   "lng": 64.497176
+  },
+  {
+   "id": "s_sabiyon",
+   "name": "Sabiyon",
+   "lat": 39.764202,
+   "lng": 64.492945
+  },
+  {
+   "id": "s_hukumatobod_mfy",
+   "name": "Hukumatobod MFY",
+   "lat": 39.774398,
+   "lng": 64.491074
+  },
+  {
+   "id": "s_tir_park",
+   "name": "Tir park",
+   "lat": 39.807394,
+   "lng": 64.421233
+  },
+  {
+   "id": "s_namunali_uylar",
+   "name": "Namunali uylar",
+   "lat": 39.791422,
+   "lng": 64.400749
+  },
+  {
+   "id": "s_neft_va_gaz_texnikumi",
+   "name": "Neft va gaz texnikumi",
+   "lat": 39.762538,
+   "lng": 64.412785
+  },
+  {
+   "id": "s_sport_maktab",
+   "name": "Sport maktab",
+   "lat": 39.762926,
+   "lng": 64.413631
+  },
+  {
+   "id": "s_megamarket",
+   "name": "Megamarket"
+  },
+  {
+   "id": "s_semurg",
+   "name": "Semurg‘",
+   "lat": 39.748921,
+   "lng": 64.433669
+  },
+  {
+   "id": "s_stomatologiya",
+   "name": "Stomatologiya",
+   "lat": 39.748852,
+   "lng": 64.433693
+  },
+  {
+   "id": "s_markaziy_poliklinika",
+   "name": "Markaziy poliklinika",
+   "lat": 39.748556,
+   "lng": 64.432931
+  },
+  {
+   "id": "s_chinor_mall",
+   "name": "Chinor mall",
+   "lat": 39.741814,
+   "lng": 64.429939
+  },
+  {
+   "id": "s_gulliver",
+   "name": "Gulliver",
+   "lat": 39.743467,
+   "lng": 64.429257
+  },
+  {
+   "id": "s_udurgi",
+   "name": "Udurg‘i",
+   "lat": 39.726198,
+   "lng": 64.429225
+  },
+  {
+   "id": "s_a_toqay",
+   "name": "A.To‘qay",
+   "lat": 39.768831,
+   "lng": 64.411452
+  },
+  {
+   "id": "s_17_maktab",
+   "name": "17-maktab",
+   "lat": 39.766482,
+   "lng": 64.436855
+  },
+  {
+   "id": "s_fatxobod",
+   "name": "Fatxobod",
+   "lat": 39.76114,
+   "lng": 64.452162
+  },
+  {
+   "id": "s_sharq_savdo",
+   "name": "Sharq savdo",
+   "lat": 39.768477,
+   "lng": 64.45068
+  },
+  {
+   "id": "s_sherbudin",
+   "name": "Sherbudin",
+   "lat": 39.768942,
+   "lng": 64.457008
+  },
+  {
+   "id": "s_tuxumbarak",
+   "name": "Tuxumbarak",
+   "lat": 39.770626,
+   "lng": 64.462993
+  },
+  {
+   "id": "s_orifon",
+   "name": "Orifon",
+   "lat": 39.774933,
+   "lng": 64.463716
+  },
+  {
+   "id": "s_market",
+   "name": "Market"
+  },
+  {
+   "id": "s_24_maktab",
+   "name": "24-maktab",
+   "lat": 39.805656,
+   "lng": 64.463035
+  },
+  {
+   "id": "s_quyi_ozbekon",
+   "name": "Quyi O‘zbekon",
+   "lat": 39.812195,
+   "lng": 64.479606
+  },
+  {
+   "id": "s_4r69",
+   "name": "4R69"
+  },
+  {
+   "id": "s_parrandachilik",
+   "name": "Parrandachilik"
+  },
+  {
+   "id": "s_sarayonobod",
+   "name": "Sarayonobod"
+  },
+  {
+   "id": "s_rohat_fayz",
+   "name": "Rohat Fayz"
+  },
+  {
+   "id": "s_omad_market",
+   "name": "Omad market"
+  },
+  {
+   "id": "s_qoraqushxona",
+   "name": "Qoraqushxona",
+   "lat": 39.800182,
+   "lng": 64.530182
+  },
+  {
+   "id": "s_b_naqshband_ziyoratgohi",
+   "name": "B.Naqshband ziyoratgohi",
+   "lat": 39.800187,
+   "lng": 64.53655
+  },
+  {
+   "id": "s_maktab_internat",
+   "name": "Maktab internat"
+  },
+  {
+   "id": "s_talcha",
+   "name": "Talcha"
+  },
+  {
+   "id": "s_anor",
+   "name": "Anor"
+  },
+  {
+   "id": "s_kurjan_aholi_punkti",
+   "name": "Kurjan aholi punkti",
+   "lat": 39.792638,
+   "lng": 64.5691
+  },
+  {
+   "id": "s_alpomish_kochasi",
+   "name": "Alpomish ko‘chasi",
+   "lat": 39.747984,
+   "lng": 64.458215
+  },
+  {
+   "id": "s_hilol",
+   "name": "Hilol",
+   "lat": 39.743162,
+   "lng": 64.442478
+  },
+  {
+   "id": "s_4_sonli_poliklinika",
+   "name": "4-sonli poliklinika",
+   "lat": 39.78649,
+   "lng": 64.430052
+  },
+  {
+   "id": "s_karvon_bozori",
+   "name": "Karvon bozori",
+   "lat": 39.802394,
+   "lng": 64.428828
+  },
+  {
+   "id": "s_sayqal_kafe",
+   "name": "Sayqal kafe",
+   "lat": 39.806058,
+   "lng": 64.423394
+  },
+  {
+   "id": "s_sheyxoncha",
+   "name": "Sheyxoncha",
+   "lat": 39.812387,
+   "lng": 64.412729
+  },
+  {
+   "id": "s_shayxon",
+   "name": "Shayxon",
+   "lat": 39.811538,
+   "lng": 64.413481
+  },
+  {
+   "id": "s_kapilka",
+   "name": "Kapilka"
+  },
+  {
+   "id": "s_ruhiy_kasalliklar_shifoxonasi",
+   "name": "Ruhiy kasalliklar shifoxonasi"
+  },
+  {
+   "id": "s_otchopar",
+   "name": "Otchopar",
+   "lat": 39.818719,
+   "lng": 64.401435
+  },
+  {
+   "id": "s_bachoq",
+   "name": "Bachoq",
+   "lat": 39.835914,
+   "lng": 64.371762
+  },
+  {
+   "id": "s_safkarda",
+   "name": "Safkarda",
+   "lat": 39.835254,
+   "lng": 64.372301
+  },
+  {
+   "id": "s_kogon_bosh_bekati",
+   "name": "Kogon bosh bekati",
+   "lat": 39.723291,
+   "lng": 64.547417
+  },
+  {
+   "id": "s_hokimyat",
+   "name": "Hokimyat"
+  },
+  {
+   "id": "s_dokaxleb",
+   "name": "Dokaxleb"
+  },
+  {
+   "id": "s_shodlik",
+   "name": "Shodlik"
+  },
+  {
+   "id": "s_taraqqiyot",
+   "name": "Taraqqiyot"
+  },
+  {
+   "id": "s_shorobod",
+   "name": "Sho‘robod",
+   "lat": 39.734382,
+   "lng": 64.508575
+  },
+  {
+   "id": "s_deychaobod",
+   "name": "Deychaobod",
+   "lat": 39.747511,
+   "lng": 64.476983
+  },
+  {
+   "id": "s_saidobod",
+   "name": "Saidobod"
+  },
+  {
+   "id": "s_sharq_bosh_bekati",
+   "name": "Sharq bosh bekati",
+   "lat": 39.76603,
+   "lng": 64.457506
+  },
+  {
+   "id": "s_shahar_kasalxonasi",
+   "name": "Shahar kasalxonasi",
+   "lat": 39.769355,
+   "lng": 64.453008
+  },
+  {
+   "id": "s_chevar",
+   "name": "Chevar",
+   "lat": 39.770612,
+   "lng": 64.447118
+  },
+  {
+   "id": "s_davlat_xizmatlari_markazi",
+   "name": "Davlat xizmatlari markazi",
+   "lat": 39.771791,
+   "lng": 64.440615
+  },
+  {
+   "id": "s_42_maktab",
+   "name": "42-maktab",
+   "lat": 39.772934,
+   "lng": 64.43427
+  },
+  {
+   "id": "s_beeline",
+   "name": "Beeline",
+   "lat": 39.773221,
+   "lng": 64.42997
+  },
+  {
+   "id": "s_gala_osiyo_shaharchasi",
+   "name": "Gala Osiyo shaharchasi"
+  },
+  {
+   "id": "s_bozor",
+   "name": "Bozor"
+  },
+  {
+   "id": "s_mehroj_market",
+   "name": "Mehroj market"
+  },
+  {
+   "id": "s_qolba",
+   "name": "Qo‘lba"
+  },
+  {
+   "id": "s_rabotak_2",
+   "name": "Rabotak-2",
+   "lat": 39.830093,
+   "lng": 64.436113
+  },
+  {
+   "id": "s_rabotak",
+   "name": "Rabotak",
+   "lat": 39.830109,
+   "lng": 64.436159
+  },
+  {
+   "id": "s_atoyol_boshqarmasi",
+   "name": "Atoyo‘l boshqarmasi",
+   "lat": 39.815789,
+   "lng": 64.431633
+  },
+  {
+   "id": "s_qurilish_texnikumi",
+   "name": "Qurilish texnikumi",
+   "lat": 39.754348,
+   "lng": 64.439501
+  },
+  {
+   "id": "s_ulgurji_savdo_bozori",
+   "name": "Ulgurji savdo bozori",
+   "lat": 39.75155,
+   "lng": 64.441788
+  },
+  {
+   "id": "s_nbu",
+   "name": "NBU",
+   "lat": 39.762389,
+   "lng": 64.428531
+  },
+  {
+   "id": "s_yoqub_dovud",
+   "name": "Yoqub Dovud",
+   "lat": 39.760137,
+   "lng": 64.431916
+  },
+  {
+   "id": "s_bukhara_city",
+   "name": "Bukhara city",
+   "lat": 39.754954,
+   "lng": 64.437029
+  },
+  {
+   "id": "s_turizm_kolleji",
+   "name": "Turizm kolleji",
+   "lat": 39.750085,
+   "lng": 64.44035
+  },
+  {
+   "id": "s_talamiyon",
+   "name": "Talamiyon"
+  },
+  {
+   "id": "s_kolyurun",
+   "name": "Ko‘lyurun"
+  },
+  {
+   "id": "s_usmon_ibn_afon",
+   "name": "Usmon ibn Afon"
+  },
+  {
+   "id": "s_yurun_poyon",
+   "name": "Yurun poyon",
+   "lat": 39.733718,
+   "lng": 64.344667
+  },
+  {
+   "id": "s_chiltanop",
+   "name": "Chiltanop"
+  },
+  {
+   "id": "s_shalgam_xoron",
+   "name": "Shalg‘am xo‘ron"
+  },
+  {
+   "id": "s_shirin_market",
+   "name": "Shirin market"
+  },
+  {
+   "id": "s_9_maktab",
+   "name": "9-maktab",
+   "lat": 39.773214,
+   "lng": 64.412046
+  },
+  {
+   "id": "s_hazrati_imom",
+   "name": "Hazrati Imom",
+   "lat": 39.781794,
+   "lng": 64.409741
+  },
+  {
+   "id": "s_korzinka_2",
+   "name": "Korzinka-2",
+   "lat": 39.782235,
+   "lng": 64.412759
+  },
+  {
+   "id": "s_ruxshobod_2",
+   "name": "Ruxshobod-2",
+   "lat": 39.796365,
+   "lng": 64.451972
+  },
+  {
+   "id": "s_guliston_2",
+   "name": "Guliston-2",
+   "lat": 39.79227,
+   "lng": 64.446558
+  },
+  {
+   "id": "s_amiron_toyxona",
+   "name": "Amiron to‘yxona",
+   "lat": 39.801402,
+   "lng": 64.457618
+  },
+  {
+   "id": "s_mirgosim",
+   "name": "Mirg‘osim",
+   "lat": 39.809097,
+   "lng": 64.473863
+  },
+  {
+   "id": "s_turunburun",
+   "name": "Turunburun",
+   "lat": 39.817287,
+   "lng": 64.488916
+  },
+  {
+   "id": "s_27_maktab",
+   "name": "27-maktab",
+   "lat": 39.816602,
+   "lng": 64.493152
+  },
+  {
+   "id": "s_saribozor",
+   "name": "Saribozor",
+   "lat": 39.816969,
+   "lng": 64.499245
+  },
+  {
+   "id": "s_gurbuncha",
+   "name": "G‘urbuncha",
+   "lat": 39.822454,
+   "lng": 64.504385
+  },
+  {
+   "id": "s_gurbuncha_2",
+   "name": "G‘urbuncha-2",
+   "lat": 39.825936,
+   "lng": 64.506105
+  },
+  {
+   "id": "s_beshkappa",
+   "name": "Beshkappa",
+   "lat": 39.828403,
+   "lng": 64.506438
+  },
+  {
+   "id": "s_nozi_nur_shop",
+   "name": "Nozi Nur shop"
+  },
+  {
+   "id": "s_xonabod",
+   "name": "Xonabod",
+   "lat": 39.780809,
+   "lng": 64.383051
+  },
+  {
+   "id": "s_masjid",
+   "name": "Masjid",
+   "lat": 39.773975,
+   "lng": 64.335764
+  },
+  {
+   "id": "s_chorbakr",
+   "name": "Chorbakr"
+  },
+  {
+   "id": "s_dehmiyona",
+   "name": "Dehmiyona"
+  },
+  {
+   "id": "s_23_maktab",
+   "name": "23-maktab",
+   "lat": 39.766331,
+   "lng": 64.330308
+  },
+  {
+   "id": "s_ibn_sino",
+   "name": "Ibn Sino"
+  },
+  {
+   "id": "s_paxtakor",
+   "name": "Paxtakor",
+   "lat": 39.783419,
+   "lng": 64.41607
+  },
+  {
+   "id": "s_taksiremontmashservis",
+   "name": "Taksiremontmashservis",
+   "lat": 39.783315,
+   "lng": 64.418846
+  },
+  {
+   "id": "s_istirohat_bogi",
+   "name": "Istirohat bog‘i",
+   "lat": 39.781604,
+   "lng": 64.428379
+  },
+  {
+   "id": "s_dilkusho_bozor",
+   "name": "Dilkusho bozor",
+   "lat": 39.788271,
+   "lng": 64.44194
+  },
+  {
+   "id": "s_dilkusho",
+   "name": "Dilkusho",
+   "lat": 39.79096,
+   "lng": 64.445608
+  },
+  {
+   "id": "s_sadaf_toyxona",
+   "name": "Sadaf to‘yxona",
+   "lat": 39.787695,
+   "lng": 64.448747
+  },
+  {
+   "id": "s_61_baza_choraahasi",
+   "name": "61-baza choraahasi"
+  },
+  {
+   "id": "s_oq_machit",
+   "name": "Oq Machit"
+  },
+  {
+   "id": "s_guchorbog",
+   "name": "Guchorbog‘"
+  },
+  {
+   "id": "s_irrigatsiya",
+   "name": "Irrigatsiya"
+  },
+  {
+   "id": "s_aeroport",
+   "name": "Aeroport",
+   "lat": 39.767234,
+   "lng": 64.464327
+  },
+  {
+   "id": "s_chortoq_mfy",
+   "name": "“Chortoq” MFY",
+   "lat": 39.752484,
+   "lng": 64.378127
+  },
+  {
+   "id": "s_36_maktab",
+   "name": "36-maktab",
+   "lat": 39.740928,
+   "lng": 64.382122
+  },
+  {
+   "id": "s_otror",
+   "name": "O‘tror",
+   "lat": 39.738439,
+   "lng": 64.392063
+  },
+  {
+   "id": "s_kunishqala",
+   "name": "Kunishqala"
+  },
+  {
+   "id": "s_olatxona",
+   "name": "Olatxona",
+   "lat": 39.733689,
+   "lng": 64.410332
+  },
+  {
+   "id": "s_yangi_ozbekiston_2",
+   "name": "Yangi O‘zbekiston-2",
+   "lat": 39.731724,
+   "lng": 64.417898
+  },
+  {
+   "id": "s_bogdasht",
+   "name": "Bog‘dasht",
+   "lat": 39.744966,
+   "lng": 64.417839
+  },
+  {
+   "id": "s_navroz",
+   "name": "Navro‘z"
+  },
+  {
+   "id": "s_a_jomiy",
+   "name": "A.Jomiy"
+  },
+  {
+   "id": "s_botir_taomlari",
+   "name": "Botir taomlari",
+   "lat": 39.74188,
+   "lng": 64.418804
+  },
+  {
+   "id": "s_udurgi_kottej",
+   "name": "Udurg‘i kottej",
+   "lat": 39.730317,
+   "lng": 64.423494
+  },
+  {
+   "id": "s_yangi_ozbekiston_bogi",
+   "name": "Yangi O‘zbekiston bog‘i",
+   "lat": 39.731724,
+   "lng": 64.417898
+  },
+  {
+   "id": "s_bekjogi",
+   "name": "Bekjo‘gi",
+   "lat": 39.729503,
+   "lng": 64.435221
+  },
+  {
+   "id": "s_sherkhan",
+   "name": "Sherkhan"
+  },
+  {
+   "id": "s_shahar_soliq",
+   "name": "Shahar soliq",
+   "lat": 39.760647,
+   "lng": 64.438735
+  },
+  {
+   "id": "s_hofiz_tanish_buxoriy",
+   "name": "Hofiz Tanish Buxoriy"
+  },
+  {
+   "id": "s_agro_bank",
+   "name": "Agro bank",
+   "lat": 39.771271,
+   "lng": 64.443918
+  },
+  {
+   "id": "s_2524_sonli_avtosaroy",
+   "name": "2524-sonli avtosaroy",
+   "lat": 39.780754,
+   "lng": 64.444277
+  },
+  {
+   "id": "s_61_avtosaroy",
+   "name": "61-avtosaroy",
+   "lat": 39.782229,
+   "lng": 64.448094
+  },
+  {
+   "id": "s_mamuriy_markaz",
+   "name": "Ma’muriy markaz"
+  },
+  {
+   "id": "s_mamuriy_markaz_2",
+   "name": "Ma’muriy markaz-2"
+  },
+  {
+   "id": "s_orifon_2",
+   "name": "Orifon-2",
+   "lat": 39.782088,
+   "lng": 64.464623
+  },
+  {
+   "id": "s_kardiologiya",
+   "name": "Kardiologiya",
+   "lat": 39.774679,
+   "lng": 64.463458
+  },
+  {
+   "id": "s_eski_shahar",
+   "name": "Eski shahar",
+   "lat": 39.773449,
+   "lng": 64.419941
+  },
+  {
+   "id": "s_76_mtm",
+   "name": "76-MTM",
+   "lat": 39.768077,
+   "lng": 64.427483
+  },
+  {
+   "id": "s_shahar_voyenkomat",
+   "name": "Shahar voyenkomat",
+   "lat": 39.766119,
+   "lng": 64.43947
+  },
+  {
+   "id": "s_karvon_shoping",
+   "name": "Karvon shoping",
+   "lat": 39.761091,
+   "lng": 64.44264
+  },
+  {
+   "id": "s_rabotipoyon",
+   "name": "Rabotipoyon",
+   "lat": 39.793649,
+   "lng": 64.367444
+  },
+  {
+   "id": "s_rabotipoyon_2",
+   "name": "Rabotipoyon-2",
+   "lat": 39.793649,
+   "lng": 64.367444
+  },
+  {
+   "id": "s_talija_chorraha",
+   "name": "Talija chorraha",
+   "lat": 39.780611,
+   "lng": 64.389363
+  },
+  {
+   "id": "s_semurg_2",
+   "name": "Semurg‘-2",
+   "lat": 39.748987,
+   "lng": 64.428238
+  },
+  {
+   "id": "s_28_maktab",
+   "name": "28-maktab",
+   "lat": 39.708934,
+   "lng": 64.432466
+  },
+  {
+   "id": "s_30_maktab",
+   "name": "30-maktab"
+  },
+  {
+   "id": "s_fayz_market",
+   "name": "Fayz market"
+  },
+  {
+   "id": "s_xumin_mfy",
+   "name": "Xumin MFY",
+   "lat": 39.693001,
+   "lng": 64.462588
+  },
+  {
+   "id": "s_trikotaj_fabrikasi",
+   "name": "Trikotaj fabrikasi"
+  }
+ ],
+ "routes": [
+  {
+   "id": "r1",
+   "number": "1",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "Buxoro AShB",
+   "to": "Novmetan",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4279592384,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_buxoro_ashb",
+    "s_oxu",
+    "s_kohna_va_boqiy_buxoro",
+    "s_afrosiyob",
+    "s_8_sonli_poliklinika",
+    "s_11_maktab",
+    "s_abu_bakr_siddiq",
+    "s_xoja_orif_mohitobon",
+    "s_1_sonli_notarius",
+    "s_samarqand_darvoza",
+    "s_sitora_bolalar_bogi",
+    "s_bolalar_shifoxonasi",
+    "s_yuridik_texnikum",
+    "s_media_park",
+    "s_buxoro_savdo_majmuasi",
+    "s_mehnat_va_bandlik",
+    "s_shahar_gaz",
+    "s_xalqbank",
+    "s_sahid_zarafshon",
+    "s_buxdu",
+    "s_paskual",
+    "s_buxmti",
+    "s_buxmti_yotoqxonasi",
+    "s_bek",
+    "s_sadaf",
+    "s_eyfel",
+    "s_korzinka",
+    "s_malaka_oshirish",
+    "s_sogdiana",
+    "s_a_somiy",
+    "s_a_somiy_2",
+    "s_gulbiyon",
+    "s_7_nohiya",
+    "s_ftiziatriya_va_pulmonologiya_markazi",
+    "s_dtm",
+    "s_ozbekon",
+    "s_zarmanoq_2",
+    "s_zarmanoq",
+    "s_34_maktab",
+    "s_harbiy_qism",
+    "s_oba",
+    "s_kunji_qala",
+    "s_omad_kafe",
+    "s_novmetan"
+   ]
+  },
+  {
+   "id": "r2",
+   "number": "2",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "Buxoro AShB",
+   "to": "Tutikunda",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4291176488,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_buxoro_ashb",
+    "s_kohna_va_boqiy_buxoro",
+    "s_8_sonli_poliklinika",
+    "s_11_maktab",
+    "s_22_maktab",
+    "s_dilkusho_machit",
+    "s_dilkusho_2",
+    "s_sport_majmuasi",
+    "s_bolalar_shifoxonasi",
+    "s_yuridik_texnikum",
+    "s_media_park",
+    "s_buxoro_savdo_majmuasi",
+    "s_buxoro_savdo_majmuasi_2",
+    "s_shahar_gaz",
+    "s_markaziy_bank",
+    "s_nihol",
+    "s_3_sektor",
+    "s_soliq_texnikumi",
+    "s_pasportniy_stol",
+    "s_melodiya",
+    "s_toqimachi_bozori",
+    "s_toqimachi_bosh_bekati",
+    "s_sitora_bozori",
+    "s_urganjiyon",
+    "s_yuqori_razoni",
+    "s_quyi_razoni",
+    "s_chorvachilik",
+    "s_shayx_hovuz",
+    "s_tutikunda"
+   ]
+  },
+  {
+   "id": "r3",
+   "number": "3",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "Chorbakr bosh bekati",
+   "to": "Pataput",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4281236786,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_chorbakr_bosh_bekati",
+    "s_daryo",
+    "s_buxoro_suv_taminot",
+    "s_s_murodov",
+    "s_markaziy_bozor",
+    "s_markaziy_bozor_2",
+    "s_bolo_hovuz",
+    "s_ark_majmuasi",
+    "s_iib",
+    "s_somoniylar_bogi",
+    "s_baby_lux",
+    "s_mirdostim",
+    "s_81_mtm",
+    "s_shaftolizor",
+    "s_trikotaj_dorixona",
+    "s_volidai_abdulazizxon",
+    "s_tibbiyot_texnikumi",
+    "s_perinatal_markazi",
+    "s_ashor_mahalla",
+    "s_biti",
+    "s_carmen",
+    "s_5_kichik_nohiya",
+    "s_mirxan",
+    "s_7_kichik_nohiya",
+    "s_orbita",
+    "s_melodiya",
+    "s_zebo",
+    "s_yangi_ozbekiston",
+    "s_shifo_nur",
+    "s_salom_hayot",
+    "s_t_farogiy",
+    "s_omad",
+    "s_foshun",
+    "s_foshun_2",
+    "s_losha",
+    "s_laylak",
+    "s_chorrabot",
+    "s_chaydaron",
+    "s_toytepa",
+    "s_diyosiyo",
+    "s_pataput"
+   ]
+  },
+  {
+   "id": "r4",
+   "number": "4",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "Moxi Xossa qo‘rg‘oni",
+   "to": "5-kichik nohiya",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4293880832,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_moxi_xossa",
+    "s_buxoro_ashb",
+    "s_yuqumli_kasalliklar_shifoxonasi",
+    "s_karvon_buyum_bozori",
+    "s_oxu",
+    "s_kohna_va_boqiy_buxoro",
+    "s_afsona_toyxonasi",
+    "s_8_sonli_poliklinika",
+    "s_11_maktab",
+    "s_xoja_orif_mohitobon",
+    "s_abu_bakr_siddiq",
+    "s_samarqand_darvoza",
+    "s_1_sonli_notarius",
+    "s_sitora_bolalar_bogi",
+    "s_bolalar_shifoxonasi",
+    "s_yuridik_texnikum",
+    "s_buxoro_savdo_majmuasi_2",
+    "s_buxoro_savdo_majmuasi",
+    "s_media_park",
+    "s_pochta",
+    "s_uztelecom",
+    "s_sport_kompleks",
+    "s_perinatal_markazi",
+    "s_afshon_mahalla",
+    "s_gufik_avitsenna",
+    "s_biti",
+    "s_qamishbar",
+    "s_chashma",
+    "s_carmen",
+    "s_mirxan",
+    "s_5_kichik_nohiya"
+   ]
+  },
+  {
+   "id": "r5",
+   "number": "5",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "F.Xo‘jayev MFY",
+   "to": "To‘qimachi bosh bekati",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4285143962,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_f_xojayev_mfy",
+    "s_abu_xavs_maqbarasi",
+    "s_markaziy_bozor",
+    "s_markaziy_bozor_2",
+    "s_s_murodov",
+    "s_buxoro_suv_taminot",
+    "s_mirdostim_2",
+    "s_mirdostim",
+    "s_viloyat_bolalar_kutubxonasi",
+    "s_m_iqbol",
+    "s_40_maktab",
+    "s_quttisoz",
+    "s_baxt",
+    "s_ishonch",
+    "s_volidai_abdulazizxon",
+    "s_viloyat_kasalxonasi",
+    "s_tibbiyot_texnikumi",
+    "s_perinatal_markazi",
+    "s_afshon_mahalla",
+    "s_gufik_avitsenna",
+    "s_avtomobil_va_yollar_kolleji",
+    "s_sugdiyona",
+    "s_bank_kolleji",
+    "s_eyfel",
+    "s_bek",
+    "s_elit_max",
+    "s_korzinka",
+    "s_sardoba",
+    "s_dilkor",
+    "s_dinamo",
+    "s_t_farogiy",
+    "s_omad",
+    "s_6_kichik_nohiya",
+    "s_32_maktab",
+    "s_olimpia_zahiralar_sport_kolleji",
+    "s_aholi_shaharchasi_2",
+    "s_aholi_shaharchasi",
+    "s_toqimachi_bosh_bekati"
+   ]
+  },
+  {
+   "id": "r6",
+   "number": "6",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "Dehoji (Ko‘chkisafed)",
+   "to": "To‘qimachi bosh bekati",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4278223759,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_dehoji_kochkisafed",
+    "s_kochkisafed",
+    "s_sarhang",
+    "s_dehcha",
+    "s_tor_tor_mahalla",
+    "s_yuqori_yangiobod",
+    "s_madaniyat_bosh_bekati",
+    "s_madaniyat_chorraha",
+    "s_dorixona",
+    "s_prestij_savdo_majmuasi",
+    "s_markaziy_bozor",
+    "s_bolo_hovuz",
+    "s_ark_majmuasi",
+    "s_somoniylar_bogi",
+    "s_imzo",
+    "s_ishonch",
+    "s_volidai_abdulazizxon",
+    "s_viloyat_bolalar_kutubxonasi",
+    "s_viloyat_kasalxonasi",
+    "s_tibbiyot_texnikumi",
+    "s_perinatal_markazi",
+    "s_afshon_mahalla",
+    "s_harbiy_qism",
+    "s_buxdu_fakulteti",
+    "s_buxmti",
+    "s_ovir",
+    "s_markaziy_dorixona",
+    "s_baxt",
+    "s_soliq_texnikumi",
+    "s_3_sektor",
+    "s_tezkor",
+    "s_pasportniy_stol",
+    "s_melodiya",
+    "s_tabassum_market",
+    "s_narshaxiy_bogi",
+    "s_toqimachi_bozori",
+    "s_toqimachi_bosh_bekati"
+   ]
+  },
+  {
+   "id": "r7",
+   "number": "7",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "Madaniyat bosh bekati",
+   "to": "Hukumatobod MFY",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4289533015,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_madaniyat_bosh_bekati",
+    "s_madaniyat_chorraha",
+    "s_dorixona",
+    "s_markaziy_bozor",
+    "s_fvb",
+    "s_s_murodov",
+    "s_buxoro_suv_taminot",
+    "s_baby_lux",
+    "s_mirdostim",
+    "s_mirdostim_2",
+    "s_ishonch",
+    "s_shahar_gaz",
+    "s_aloqa_bank",
+    "s_turon",
+    "s_sharq",
+    "s_istiqlol",
+    "s_qumgaran",
+    "s_ekspeditsiya",
+    "s_geofizika",
+    "s_laylak",
+    "s_dehmirzayon",
+    "s_sabiyon",
+    "s_hukumatobod_mfy"
+   ]
+  },
+  {
+   "id": "r8",
+   "number": "8",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "Buxoro AShB",
+   "to": "Udurg‘i aholi punkti",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4283315246,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_buxoro_ashb",
+    "s_tir_park",
+    "s_karvon_buyum_bozori",
+    "s_namunali_uylar",
+    "s_markaziy_bozor",
+    "s_markaziy_bozor_2",
+    "s_bolo_hovuz",
+    "s_ark_majmuasi",
+    "s_viloyat_bolalar_kutubxonasi",
+    "s_somoniylar_bogi",
+    "s_m_iqbol",
+    "s_volidai_abdulazizxon",
+    "s_viloyat_kasalxonasi",
+    "s_tibbiyot_texnikumi",
+    "s_neft_va_gaz_texnikumi",
+    "s_sport_maktab",
+    "s_buxdu",
+    "s_paskual",
+    "s_buxmti",
+    "s_buxmti_yotoqxonasi",
+    "s_megamarket",
+    "s_semurg",
+    "s_stomatologiya",
+    "s_markaziy_poliklinika",
+    "s_chinor_mall",
+    "s_gulliver",
+    "s_olimpia_zahiralar_sport_kolleji",
+    "s_6_kichik_nohiya",
+    "s_omad",
+    "s_udurgi"
+   ]
+  },
+  {
+   "id": "r9",
+   "number": "9",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "Madaniyat bosh bekati",
+   "to": "Kurjan aholi punkti",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4281812815,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_madaniyat_bosh_bekati",
+    "s_tor_tor_mahalla",
+    "s_madaniyat_chorraha",
+    "s_dorixona",
+    "s_markaziy_bozor",
+    "s_prestij_savdo_majmuasi",
+    "s_markaziy_bozor_2",
+    "s_imzo",
+    "s_ishonch",
+    "s_viloyat_bolalar_kutubxonasi",
+    "s_iib",
+    "s_sport_maktab",
+    "s_viloyat_kasalxonasi",
+    "s_a_toqay",
+    "s_pochta",
+    "s_buxoro_savdo_majmuasi",
+    "s_17_maktab",
+    "s_fatxobod",
+    "s_sharq_savdo",
+    "s_aloqa_bank",
+    "s_sherbudin",
+    "s_tuxumbarak",
+    "s_orifon",
+    "s_market",
+    "s_24_maktab",
+    "s_ozbekon",
+    "s_quyi_ozbekon",
+    "s_4r69",
+    "s_parrandachilik",
+    "s_sarayonobod",
+    "s_rohat_fayz",
+    "s_omad_market",
+    "s_qoraqushxona",
+    "s_b_naqshband_ziyoratgohi",
+    "s_maktab_internat",
+    "s_talcha",
+    "s_anor",
+    "s_kurjan_aholi_punkti"
+   ]
+  },
+  {
+   "id": "r10",
+   "number": "10",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "Alpomish ko‘chasi",
+   "to": "Safkarda aholi punkti",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4288584996,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_alpomish_kochasi",
+    "s_hilol",
+    "s_chinor_mall",
+    "s_dinamo",
+    "s_dilkor",
+    "s_megamarket",
+    "s_buxmti_yotoqxonasi",
+    "s_buxmti",
+    "s_paskual",
+    "s_buxdu",
+    "s_pochta",
+    "s_buxoro_savdo_majmuasi",
+    "s_buxoro_savdo_majmuasi_2",
+    "s_media_park",
+    "s_yuridik_texnikum",
+    "s_bolalar_shifoxonasi",
+    "s_4_sonli_poliklinika",
+    "s_22_maktab",
+    "s_kohna_va_boqiy_buxoro",
+    "s_karvon_bozori",
+    "s_sayqal_kafe",
+    "s_tir_park",
+    "s_sheyxoncha",
+    "s_shayxon",
+    "s_kapilka",
+    "s_ruhiy_kasalliklar_shifoxonasi",
+    "s_otchopar",
+    "s_bachoq",
+    "s_safkarda"
+   ]
+  },
+  {
+   "id": "r11",
+   "number": "11",
+   "kind": "suburban",
+   "vehicle": "Avtobus",
+   "from": "Kogon bosh bekati",
+   "to": "Eski shahar",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4280825235,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_kogon_bosh_bekati",
+    "s_hokimyat",
+    "s_dokaxleb",
+    "s_shodlik",
+    "s_taraqqiyot",
+    "s_shorobod",
+    "s_dehmirzayon",
+    "s_geofizika",
+    "s_deychaobod",
+    "s_saidobod",
+    "s_sharq_bosh_bekati",
+    "s_sherbudin",
+    "s_shahar_kasalxonasi",
+    "s_chevar",
+    "s_davlat_xizmatlari_markazi",
+    "s_42_maktab",
+    "s_beeline"
+   ]
+  },
+  {
+   "id": "r12",
+   "number": "12",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "Gala Osiyo shaharchasi",
+   "to": "Ulgurji savdo bozori",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4278217052,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_gala_osiyo_shaharchasi",
+    "s_stomatologiya",
+    "s_hokimyat",
+    "s_bozor",
+    "s_mehroj_market",
+    "s_qolba",
+    "s_rabotak_2",
+    "s_rabotak",
+    "s_atoyol_boshqarmasi",
+    "s_yuqumli_kasalliklar_shifoxonasi",
+    "s_karvon_buyum_bozori",
+    "s_buxoro_ashb",
+    "s_karvon_bozori",
+    "s_kohna_va_boqiy_buxoro",
+    "s_22_maktab",
+    "s_4_sonli_poliklinika",
+    "s_bolalar_shifoxonasi",
+    "s_yuridik_texnikum",
+    "s_media_park",
+    "s_buxoro_savdo_majmuasi",
+    "s_buxoro_savdo_majmuasi_2",
+    "s_pochta",
+    "s_buxdu",
+    "s_paskual",
+    "s_ovir",
+    "s_baxt",
+    "s_markaziy_dorixona",
+    "s_qurilish_texnikumi",
+    "s_ulgurji_savdo_bozori"
+   ]
+  },
+  {
+   "id": "r13",
+   "number": "13",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "Madaniyat bosh bekati",
+   "to": "To‘qimachi bosh bekati",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4279592384,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_madaniyat_bosh_bekati",
+    "s_madaniyat_chorraha",
+    "s_markaziy_bozor",
+    "s_markaziy_bozor_2",
+    "s_somoniylar_bogi",
+    "s_bolo_hovuz",
+    "s_ark_majmuasi",
+    "s_baby_lux",
+    "s_81_mtm",
+    "s_shaftolizor",
+    "s_trikotaj_dorixona",
+    "s_volidai_abdulazizxon",
+    "s_viloyat_kasalxonasi",
+    "s_tibbiyot_texnikumi",
+    "s_neft_va_gaz_texnikumi",
+    "s_sport_maktab",
+    "s_buxdu",
+    "s_xalqbank",
+    "s_nbu",
+    "s_markaziy_bank",
+    "s_nihol",
+    "s_yoqub_dovud",
+    "s_bukhara_city",
+    "s_ulgurji_savdo_bozori",
+    "s_turizm_kolleji",
+    "s_pasportniy_stol",
+    "s_melodiya",
+    "s_toqimachi_bozori",
+    "s_toqimachi_bosh_bekati"
+   ]
+  },
+  {
+   "id": "r14",
+   "number": "14",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "Talamiyon",
+   "to": "9-maktab",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4291176488,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_talamiyon",
+    "s_kolyurun",
+    "s_usmon_ibn_afon",
+    "s_yurun_poyon",
+    "s_chiltanop",
+    "s_shalgam_xoron",
+    "s_shirin_market",
+    "s_40_maktab",
+    "s_buxoro_suv_taminot",
+    "s_s_murodov",
+    "s_fvb",
+    "s_markaziy_bozor",
+    "s_bolo_hovuz",
+    "s_ark_majmuasi",
+    "s_somoniylar_bogi",
+    "s_9_maktab"
+   ]
+  },
+  {
+   "id": "r15",
+   "number": "15",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "Madaniyat bosh bekati",
+   "to": "Beshkappa",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4281236786,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_madaniyat_bosh_bekati",
+    "s_tor_tor_mahalla",
+    "s_madaniyat_chorraha",
+    "s_dorixona",
+    "s_prestij_savdo_majmuasi",
+    "s_markaziy_bozor_2",
+    "s_hazrati_imom",
+    "s_korzinka_2",
+    "s_samarqand_darvoza",
+    "s_abu_bakr_siddiq",
+    "s_xoja_orif_mohitobon",
+    "s_8_sonli_poliklinika",
+    "s_afsona_toyxonasi",
+    "s_kohna_va_boqiy_buxoro",
+    "s_oxu",
+    "s_karvon_bozori",
+    "s_ruxshobod_2",
+    "s_guliston_2",
+    "s_amiron_toyxona",
+    "s_24_maktab",
+    "s_mirgosim",
+    "s_ozbekon",
+    "s_turunburun",
+    "s_27_maktab",
+    "s_saribozor",
+    "s_gurbuncha",
+    "s_gurbuncha_2",
+    "s_beshkappa"
+   ]
+  },
+  {
+   "id": "r16",
+   "number": "16",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "9-maktab",
+   "to": "23-maktab",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4293880832,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_9_maktab",
+    "s_ark_majmuasi",
+    "s_bolo_hovuz",
+    "s_markaziy_bozor_2",
+    "s_prestij_savdo_majmuasi",
+    "s_markaziy_bozor",
+    "s_dorixona",
+    "s_madaniyat_chorraha",
+    "s_nozi_nur_shop",
+    "s_xonabod",
+    "s_ozbekon",
+    "s_masjid",
+    "s_chorbakr",
+    "s_dehmiyona",
+    "s_23_maktab"
+   ]
+  },
+  {
+   "id": "r17",
+   "number": "17",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "Chorbakr bosh bekati",
+   "to": "Aeroport",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4285143962,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_chorbakr_bosh_bekati",
+    "s_daryo",
+    "s_40_maktab",
+    "s_buxoro_suv_taminot",
+    "s_s_murodov",
+    "s_fvb",
+    "s_markaziy_bozor_2",
+    "s_markaziy_bozor",
+    "s_hazrati_imom",
+    "s_korzinka",
+    "s_ibn_sino",
+    "s_paxtakor",
+    "s_taksiremontmashservis",
+    "s_samarqand_darvoza",
+    "s_1_sonli_notarius",
+    "s_istirohat_bogi",
+    "s_sport_majmuasi",
+    "s_dilkusho_2",
+    "s_dilkusho_machit",
+    "s_dilkusho_bozor",
+    "s_dilkusho",
+    "s_sadaf_toyxona",
+    "s_61_baza_choraahasi",
+    "s_oq_machit",
+    "s_orifon",
+    "s_guchorbog",
+    "s_irrigatsiya",
+    "s_24_maktab",
+    "s_sherbudin",
+    "s_aeroport"
+   ]
+  },
+  {
+   "id": "r18",
+   "number": "18",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "“Chortoq” MFY",
+   "to": "Kardiologiya",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4278223759,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_chortoq_mfy",
+    "s_36_maktab",
+    "s_otror",
+    "s_7_kichik_nohiya",
+    "s_kunishqala",
+    "s_olatxona",
+    "s_yangi_ozbekiston_2",
+    "s_bogdasht",
+    "s_navroz",
+    "s_a_jomiy",
+    "s_melodiya",
+    "s_botir_taomlari",
+    "s_yangi_ozbekiston",
+    "s_udurgi_kottej",
+    "s_yangi_ozbekiston_bogi",
+    "s_shifo_nur",
+    "s_salom_hayot",
+    "s_bekjogi",
+    "s_t_farogiy",
+    "s_sherkhan",
+    "s_sardoba",
+    "s_bek",
+    "s_buxmti_yotoqxonasi",
+    "s_buxmti",
+    "s_ovir",
+    "s_baxt",
+    "s_markaziy_dorixona",
+    "s_shahar_soliq",
+    "s_hofiz_tanish_buxoriy",
+    "s_aloqa_bank",
+    "s_sharq_savdo",
+    "s_agro_bank",
+    "s_2524_sonli_avtosaroy",
+    "s_61_avtosaroy",
+    "s_mamuriy_markaz",
+    "s_mamuriy_markaz_2",
+    "s_orifon_2",
+    "s_kardiologiya"
+   ]
+  },
+  {
+   "id": "r19",
+   "number": "19",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "Karvon bozor",
+   "to": "Karvon shoping",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4289533015,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_karvon_bozori",
+    "s_yuqumli_kasalliklar_shifoxonasi",
+    "s_buxoro_ashb",
+    "s_kohna_va_boqiy_buxoro",
+    "s_22_maktab",
+    "s_4_sonli_poliklinika",
+    "s_bolalar_shifoxonasi",
+    "s_yuridik_texnikum",
+    "s_beeline",
+    "s_media_park",
+    "s_eski_shahar",
+    "s_76_mtm",
+    "s_buxoro_savdo_majmuasi",
+    "s_buxoro_savdo_majmuasi_2",
+    "s_17_maktab",
+    "s_shahar_voyenkomat",
+    "s_karvon_shoping"
+   ]
+  },
+  {
+   "id": "r21",
+   "number": "21",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "Chorbakr bosh bekati",
+   "to": "Xumin MFY",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4283315246,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_chorbakr_bosh_bekati",
+    "s_rabotipoyon",
+    "s_rabotipoyon_2",
+    "s_daryo",
+    "s_talija_chorraha",
+    "s_madaniyat_chorraha",
+    "s_markaziy_bozor",
+    "s_markaziy_bozor_2",
+    "s_hazrati_imom",
+    "s_paxtakor",
+    "s_taksiremontmashservis",
+    "s_samarqand_darvoza",
+    "s_1_sonli_notarius",
+    "s_istirohat_bogi",
+    "s_bolalar_shifoxonasi",
+    "s_yuridik_texnikum",
+    "s_media_park",
+    "s_buxoro_savdo_majmuasi_2",
+    "s_buxoro_savdo_majmuasi",
+    "s_shahar_gaz",
+    "s_yoqub_dovud",
+    "s_nihol",
+    "s_markaziy_dorixona",
+    "s_markaziy_bank",
+    "s_ovir",
+    "s_buxmti",
+    "s_buxmti_yotoqxonasi",
+    "s_baxt",
+    "s_soliq_texnikumi",
+    "s_semurg_2",
+    "s_semurg",
+    "s_markaziy_poliklinika",
+    "s_pasportniy_stol",
+    "s_melodiya",
+    "s_toqimachi_bozori",
+    "s_udurgi",
+    "s_foshun",
+    "s_28_maktab",
+    "s_losha",
+    "s_laylak",
+    "s_30_maktab",
+    "s_fayz_market",
+    "s_urganjiyon",
+    "s_xumin_mfy"
+   ]
+  },
+  {
+   "id": "r33",
+   "number": "33",
+   "kind": "city",
+   "vehicle": "Avtobus",
+   "from": "Trikotaj fabrikasi",
+   "to": "Moxi Xossa sanatoriyasi",
+   "fare": 0,
+   "intervalMin": 0,
+   "startTime": "",
+   "endTime": "",
+   "color": 4281812815,
+   "note": "Manba: rasmiy yo‘nalish chizmasi. Bekatlar tartibi sxemadan olingan.",
+   "stopIds": [
+    "s_trikotaj_fabrikasi",
+    "s_volidai_abdulazizxon",
+    "s_viloyat_kasalxonasi",
+    "s_tibbiyot_texnikumi",
+    "s_neft_va_gaz_texnikumi",
+    "s_sport_maktab",
+    "s_buxdu",
+    "s_sahid_zarafshon",
+    "s_xalqbank",
+    "s_shahar_gaz",
+    "s_buxoro_savdo_majmuasi",
+    "s_media_park",
+    "s_yuridik_texnikum",
+    "s_bolalar_shifoxonasi",
+    "s_istirohat_bogi",
+    "s_samarqand_darvoza",
+    "s_11_maktab",
+    "s_kohna_va_boqiy_buxoro",
+    "s_karvon_bozori",
+    "s_buxoro_ashb",
+    "s_moxi_xossa"
+   ]
+  }
+ ]
+}
