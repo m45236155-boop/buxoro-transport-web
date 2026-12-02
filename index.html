@@ -17,8 +17,12 @@
   <base href="/buxoro-transport-web/">
 
   <meta charset="UTF-8">
+  <!-- Xavfsizlik: sahifa faqat o'z fayllari va quyidagi ishonchli manzillar bilan ishlaydi.
+       Begona skript (XSS) yuklanmaydi va kirish tokeni begona saytga yuborilmaydi. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tile.openstreetmap.org https://server.arcgisonline.com; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' data: blob: https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://router.project-osrm.org https://tile.openstreetmap.org https://server.arcgisonline.com https://fonts.gstatic.com https://fonts.googleapis.com; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
-  <meta name="description" content="A new Flutter project.">
+  <meta name="description" content="Buxoro jamoat transporti: yo'nalishlar, bekatlar va yo'l topish.">
 
   <!--
     Uncomment the tag below to lay the app out underneath the parts of the
@@ -35,13 +39,13 @@
   <!-- iOS meta tags & icons -->
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black">
-  <meta name="apple-mobile-web-app-title" content="buxoro_transport">
+  <meta name="apple-mobile-web-app-title" content="Buxoro Transport">
   <link rel="apple-touch-icon" href="icons/Icon-192.png">
 
   <!-- Favicon -->
   <link rel="icon" type="image/png" href="favicon.png"/>
 
-  <title>buxoro_transport</title>
+  <title>Buxoro Transport</title>
   <link rel="manifest" href="manifest.json">
 </head>
 <body>
