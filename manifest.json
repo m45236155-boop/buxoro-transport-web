@@ -1,11 +1,11 @@
 {
-    "name": "buxoro_transport",
-    "short_name": "buxoro_transport",
+    "name": "Buxoro Transport",
+    "short_name": "Buxoro Transport",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#FFFFFF",
+    "theme_color": "#14365C",
+    "description": "Buxoro jamoat transporti: yo'nalishlar, bekatlar va yo'l topish.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
